@@ -1,0 +1,13 @@
+# Where the site lives. For Hostinger use your domain:
+#   protocol=https
+#   host=yourdomain.com
+#   port=443
+#   base_path=            (or /music if the site is in a sub-folder)
+protocol=http
+host=localhost
+port=8080
+base_path=
+# highest demo song id in your database (database.sql seeds 1-8) and the demo video id
+min_song_id=1
+max_song_id=8
+video_id=1

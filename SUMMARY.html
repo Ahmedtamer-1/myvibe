@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MyVibe – Test Results Summary</title>
+<style>
+  :root { --ink:#1d1d1f; --muted:#6e6e73; --line:#e3e3e6; --bg:#fbfbfa; --pass:#1a7f37; --passbg:#e8f5ec; --fail:#b42318; --failbg:#fdecea; --warn:#9a6700; --warnbg:#fff6dd; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#ececef; --muted:#9a9aa0; --line:#34343a; --bg:#161618; --pass:#4ac26b; --passbg:#13291b; --fail:#ff7b72; --failbg:#2d1513; --warn:#e3b341; --warnbg:#2b2310; } }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.55 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:960px; margin:0 auto; padding:40px 24px 64px; }
+  h1 { font-size:28px; margin:0 0 4px; letter-spacing:-.01em; }
+  h2 { font-size:19px; margin:40px 0 12px; padding-top:16px; border-top:1px solid var(--line); }
+  h3 { font-size:15px; margin:20px 0 8px; }
+  .sub { color:var(--muted); margin:0 0 24px; }
+  table { width:100%; border-collapse:collapse; margin:8px 0 12px; font-variant-numeric:tabular-nums; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); font-weight:600; }
+  td.num, th.num { text-align:right; }
+  .tag { display:inline-block; padding:1px 8px; border-radius:999px; font-size:12px; font-weight:600; white-space:nowrap; }
+  .pass { color:var(--pass); background:var(--passbg); }
+  .fail { color:var(--fail); background:var(--failbg); }
+  .warn { color:var(--warn); background:var(--warnbg); }
+  .cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:12px; margin:16px 0 8px; }
+  .card { border:1px solid var(--line); border-radius:10px; padding:14px 16px; }
+  .card .k { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+  .card .v { font-size:22px; font-weight:650; margin:4px 0 2px; }
+  .card .d { font-size:13px; color:var(--muted); }
+  a { color:inherit; text-underline-offset:2px; }
+  code { font:13px ui-monospace, Consolas, monospace; background:color-mix(in srgb, var(--line) 50%, transparent); padding:1px 5px; border-radius:4px; }
+  .note { border-left:3px solid var(--warn); background:var(--warnbg); padding:10px 14px; border-radius:0 8px 8px 0; margin:12px 0; }
+  ul { padding-left:20px; } li { margin:4px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>MyVibe – Test Results Summary</h1>
+  <p class="sub">Selenium WebDriver (Java + TestNG) and Apache JMeter 5.6.3 · Runs on 2–3 December 2026</p>
+
+  <div class="cards">
+    <div class="card"><div class="k">Selenium · hosted site</div><div class="v">25 / 25</div><div class="d"><span class="tag pass">PASS</span> 281 s</div></div>
+    <div class="card"><div class="k">Selenium · local copy</div><div class="v">25 / 25</div><div class="d"><span class="tag pass">PASS</span> 177 s</div></div>
+    <div class="card"><div class="k">Load · 100 users · hosted</div><div class="v">74.0% errors</div><div class="d"><span class="tag fail">FAIL</span> blocked by Hostinger firewall</div></div>
+    <div class="card"><div class="k">Load · 100 users · local</div><div class="v">0.00% errors</div><div class="d"><span class="tag pass">PASS</span> p95 87 ms</div></div>
+    <div class="card"><div class="k">Stress · local</div><div class="v">&lt; 125 users</div><div class="d"><span class="tag warn">BREAKING POINT</span> at ~200 requests/s</div></div>
+    <div class="card"><div class="k">Load · 10 users · Demo Web Shop</div><div class="v">0.00% errors</div><div class="d"><span class="tag pass">PASS</span> p90 577 ms</div></div>
+  </div>
+
+  <h2>Test environments</h2>
+  <table>
+    <tr><th>Environment</th><th>Details</th></tr>
+    <tr><td>Hosted</td><td><code>https://resolute-mediumblue-opossum-04.hostingersite.com</code>: Hostinger shared hosting, PHP 8.3, behind Hostinger's CDN (hcdn)</td></tr>
+    <tr><td>Local</td><td><code>http://localhost:8080</code>: nginx 1.26 + 8 PHP 8.3 FastCGI workers + MariaDB 10.6, on the same Windows 11 PC as JMeter</td></tr>
+    <tr><td>Client</td><td>Java 25, Maven 3.9.16, Selenium 4.27 + TestNG 7.10 (headless Chrome), JMeter 5.6.3</td></tr>
+  </table>
+
+  <h2>1. Selenium functional tests: 25 / 25 passed on both sites</h2>
+  <table>
+    <tr><th>Scenario</th><th>Test cases</th><th>Hosted</th><th>Local</th></tr>
+    <tr><td>1. Login (valid and invalid)</td><td>valid login · wrong password · unknown email · empty fields · logout</td><td><span class="tag pass">5/5</span></td><td><span class="tag pass">5/5</span></td></tr>
+    <tr><td>2. Song search and filter</td><td>by title · by artist · no results · by genre · search + filter + sort</td><td><span class="tag pass">5/5</span></td><td><span class="tag pass">5/5</span></td></tr>
+    <tr><td>3. Add to / remove from playlist</td><td>add one · add several · duplicate blocked · remove one · remove all → empty state</td><td><span class="tag pass">5/5</span></td><td><span class="tag pass">5/5</span></td></tr>
+    <tr><td>4. Create-playlist flow (checkout)</td><td>name required · review shows details · edit keeps draft · cancel saves nothing · confirm saves</td><td><span class="tag pass">5/5</span></td><td><span class="tag pass">5/5</span></td></tr>
+    <tr><td>5. Confirmation and playback</td><td>name &amp; count · reference number · open playlist matches · listed in playlists · play now starts playback</td><td><span class="tag pass">5/5</span></td><td><span class="tag pass">5/5</span></td></tr>
+  </table>
+  <p>Reports: <a href="1-Selenium-Hosted/MyVibe-Test-Report.html">hosted run</a> · <a href="2-Selenium-Local/MyVibe-Test-Report.html">local run</a> · <a href="2-Selenium-Local/testng-html/index.html">TestNG HTML</a> · <a href="2-Selenium-Local/testng-results.xml">TestNG XML</a></p>
+
+  <h2>2. JMeter load test: 100 users for 5 minutes</h2>
+  <p>5 scenarios × 20 users, 60 s ramp-up, 1–3 s think time. Pass criteria: 0% errors and every test case's 95th percentile under 2 s.</p>
+  <table>
+    <tr><th>Site</th><th class="num">Requests</th><th class="num">Throughput</th><th class="num">Errors</th><th class="num">p95</th><th class="num">Max</th><th>Result</th></tr>
+    <tr><td>Hosted</td><td class="num">12,362</td><td class="num">40.9 /s</td><td class="num">74.00%</td><td class="num">288 ms</td><td class="num">20,005 ms</td><td><span class="tag fail">FAIL</span></td></tr>
+    <tr><td>Local</td><td class="num">13,400</td><td class="num">44.6 /s</td><td class="num">0.00%</td><td class="num">87 ms</td><td class="num">217 ms</td><td><span class="tag pass">PASS</span></td></tr>
+  </table>
+
+  <h3>What happened on the hosted site</h3>
+  <table>
+    <tr><th>Time into test</th><th class="num">Error rate</th><th>What failed</th></tr>
+    <tr><td>0–30 s (ramp-up)</td><td class="num">~6%</td><td>First failure: <code>TC1.3 Valid login</code> → HTTP 500 at 21 s</td></tr>
+    <tr><td>30–210 s</td><td class="num">36–59%</td><td>HTTP 500 "Database connection failed", TLS connections refused, then 401/403/419 because logins failed</td></tr>
+    <tr><td>210 s – end</td><td class="num">100%</td><td>Every connection refused: Hostinger's firewall had blocked the test PC's IP</td></tr>
+  </table>
+  <p>Errors by type: 3,895 TLS connections refused · 2,609 HTTP 500 · 779 HTTP 403 · 452 HTTP 401 · 90 HTTP 419. Afterwards Hostinger kept showing a "Checking your browser" bot check (HTTP 403) to this PC. Two later light-load attempts (25 users) stopped at the pre-check because of it.</p>
+  <p>Reports: <a href="3-JMeter-Load-Hosted/html-report/index.html">hosted dashboard</a> · <a href="4-JMeter-Load-Local/html-report/index.html">local dashboard</a></p>
+
+  <h2>3. JMeter stress test (local copy)</h2>
+  <p>5 steps, 3 minutes each, 60 s ramp-up, 0.1–0.4 s think time. Breaking point = first step with more than ~1% errors or p95 above 5 s.</p>
+  <table>
+    <tr><th class="num">Users</th><th class="num">Requests</th><th class="num">Throughput</th><th class="num">Errors</th><th class="num">Avg</th><th class="num">p95</th><th class="num">Max</th><th>Main errors</th></tr>
+    <tr><td class="num">125</td><td class="num">36,270</td><td class="num">200.8 /s</td><td class="num">23.43%</td><td class="num">270 ms</td><td class="num">588 ms</td><td class="num">1.6 s</td><td>HTTP 500 "Database connection failed"</td></tr>
+    <tr><td class="num">250</td><td class="num">35,960</td><td class="num">198.2 /s</td><td class="num">31.01%</td><td class="num">798 ms</td><td class="num">1,725 ms</td><td class="num">4.5 s</td><td>HTTP 500, then 401/419 because logins failed</td></tr>
+    <tr><td class="num">500</td><td class="num">36,956</td><td class="num">203.3 /s</td><td class="num">27.81%</td><td class="num">1,784 ms</td><td class="num">3,774 ms</td><td class="num">6.9 s</td><td>HTTP 500, 401</td></tr>
+    <tr><td class="num">750</td><td class="num">61,555</td><td class="num">334.4 /s</td><td class="num">77.12%</td><td class="num">1,593 ms</td><td class="num">5,926 ms</td><td class="num">19.3 s</td><td>HTTP 500, HTTP 502 (PHP workers overloaded), socket errors</td></tr>
+    <tr><td class="num">1,000</td><td class="num">153,684</td><td class="num">819.1 /s</td><td class="num">93.05%</td><td class="num">734 ms</td><td class="num">4,738 ms</td><td class="num">27.8 s</td><td>Connections refused (116,625), HTTP 500, 502</td></tr>
+  </table>
+  <p>Reports: <a href="5-JMeter-Stress-Local/125-users/html-report/index.html">125</a> · <a href="5-JMeter-Stress-Local/250-users/html-report/index.html">250</a> · <a href="5-JMeter-Stress-Local/500-users/html-report/index.html">500</a> · <a href="5-JMeter-Stress-Local/750-users/html-report/index.html">750</a> · <a href="5-JMeter-Stress-Local/1000-users/html-report/index.html">1,000</a> users</p>
+  <ul>
+    <li><b>Throughput tops out at ~200 requests/s</b> from 125 to 500 users. Response times climb as users are added, but the number of requests served stays flat. That's a saturated system.</li>
+    <li><b>The breaking point is below 125 concurrent users</b> (stress pacing) on this setup. At 750+ users the PHP workers stop keeping up (HTTP 502) and at 1,000 the server refuses most connections.</li>
+  </ul>
+
+  <h2>4. Root cause of the HTTP 500 errors</h2>
+  <p>Every saved 500 response body (7,538 of 7,538 at 125 users) is the site's own page <code>Database connection failed</code>, from <code>includes/bootstrap.php:73</code>. It is the same message the hosted site returned under load.</p>
+  <ul>
+    <li>MariaDB was never the limit: <code>Max_used_connections</code> = 9 of 500, <code>Connection_errors_max_connections</code> = 0, <code>Aborted_connects</code> = 0.</li>
+    <li>Windows ran out of local network ports: ~49,800 connections were in <code>TIME_WAIT</code> against a dynamic range of 16,384 ports. Each page view opens a <b>new</b> MySQL connection and closes it. At ~200 requests/s, closed connections pile up in TIME_WAIT (Windows' cooldown on closed connections) faster than they are released, and new connections fail.</li>
+    <li>On Hostinger, the same "one new database connection per request" pattern most likely ran into the shared plan's connection or process limit (<code>max_user_connections</code> / entry processes). This could not be confirmed, because Hostinger's firewall blocked the test before the error bodies were captured.</li>
+  </ul>
+  <div class="note">The local stress numbers partly measure the test PC: JMeter, nginx, PHP and MariaDB all shared one Windows machine and its 16,384 ports. Treat them as a lower bound, not a production capacity figure.</div>
+
+  <h2>5. Findings and recommendations</h2>
+  <table>
+    <tr><th>#</th><th>Finding</th><th>Severity</th><th>Recommendation</th></tr>
+    <tr><td>F1</td><td>A new database connection is opened for every request. Under load this fails with HTTP 500 "Database connection failed".</td><td><span class="tag fail">High</span></td><td>Enable persistent connections (<code>PDO::ATTR_PERSISTENT =&gt; true</code> in <code>db()</code>), or avoid opening the DB on pages that don't need it.</td></tr>
+    <tr><td>F2</td><td>A DB connection failure returns a bare HTML 500, including from JSON API endpoints. Clients then get HTML where they expect JSON.</td><td><span class="tag warn">Medium</span></td><td>Return HTTP 503 + <code>Retry-After</code>, and JSON for <code>/api/*</code> requests.</td></tr>
+    <tr><td>F3</td><td>Hostinger's CDN firewall blocks the client IP after sustained load (TLS refused, then a JS bot check).</td><td><span class="tag warn">Info</span></td><td>Expected on shared hosting. Allowlist the tester's IP during test windows, or load-test a staging/local copy.</td></tr>
+    <tr><td>F4</td><td><code>run-*.bat</code> and <code>jmeter.bat</code> fail when the project path contains <code>&amp;</code> (e.g. <code>D:\Work\v&amp;v</code>).</td><td><span class="tag warn">Low</span></td><td>Use the included <code>run-light.ps1</code> (calls the JMeter jar directly) or a path without <code>&amp;</code>.</td></tr>
+  </table>
+
+  <h2>6. JMeter light load: Demo Web Shop (public practice shop)</h2>
+  <p>https://demowebshop.tricentis.com · 10 users, 30 s ramp-up, 2 minutes, 2–4 s think time, SLA 3 s. Kept light because the site is shared.</p>
+  <table>
+    <tr><th>Test case</th><th class="num">Requests</th><th class="num">Avg</th><th class="num">p90</th><th class="num">Errors</th></tr>
+    <tr><td>TC01 Home page</td><td class="num">56</td><td class="num">584 ms</td><td class="num">650 ms</td><td class="num">0</td></tr>
+    <tr><td>TC02 Books category</td><td class="num">56</td><td class="num">376 ms</td><td class="num">399 ms</td><td class="num">0</td></tr>
+    <tr><td>TC03 Search for computer</td><td class="num">53</td><td class="num">547 ms</td><td class="num">586 ms</td><td class="num">0</td></tr>
+    <tr><td>TC04 Product page</td><td class="num">52</td><td class="num">396 ms</td><td class="num">406 ms</td><td class="num">0</td></tr>
+    <tr><td>TC05 Add product to cart (AJAX)</td><td class="num">48</td><td class="num">220 ms</td><td class="num">250 ms</td><td class="num">0</td></tr>
+    <tr><td>TC06 Shopping cart shows product</td><td class="num">47</td><td class="num">409 ms</td><td class="num">434 ms</td><td class="num">0</td></tr>
+    <tr><td><b>Total</b></td><td class="num"><b>312</b></td><td class="num"><b>427 ms</b></td><td class="num"><b>577 ms</b></td><td class="num"><b>0</b></td></tr>
+  </table>
+  <p>Report: <a href="6-JMeter-DemoWebShop/html-report/index.html">Demo Web Shop dashboard</a> · plan: <a href="6-JMeter-DemoWebShop/DemoWebShop_Load.jmx">DemoWebShop_Load.jmx</a></p>
+
+  <h2>Full report and graphs</h2>
+  <p><a href="0-Report/MyVibe_VV_Final_Report.docx">MyVibe_VV_Final_Report.docx</a> · <a href="0-Report/MyVibe_VV_Final_Report.pdf">PDF</a> · all graph screenshots in <a href="0-Report/screenshots/">0-Report/screenshots/</a></p>
+
+  <h2>Housekeeping</h2>
+  <ul>
+    <li>The hosted load test created test playlists whose cleanup step partly failed. Remove them in phpMyAdmin with the cleanup SQL in README section 6.</li>
+    <li>Turn Hostinger's bot protection back on if it was turned off for testing.</li>
+  </ul>
+</main>
+</body>
+</html>

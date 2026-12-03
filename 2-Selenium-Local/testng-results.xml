@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="25" passed="25" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-03T00:03:11 EET" name="MyVibe Functional Suite" finished-at="2026-12-03T00:06:07 EET" duration-ms="176429">
+    <groups>
+    </groups>
+    <test started-at="2026-12-03T00:03:11 EET" name="Scenario 1 - Login (valid and invalid)" finished-at="2026-12-03T00:03:37 EET" duration-ms="25992">
+      <class name="com.myvibe.tests.LoginTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.LoginTests@1ddf84b8]" started-at="2026-12-03T00:03:11 EET" name="setUp" finished-at="2026-12-03T00:03:16 EET" duration-ms="4889" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validLoginOpensHomePage()[pri:1, instance:com.myvibe.tests.LoginTests@1ddf84b8]" started-at="2026-12-03T00:03:16 EET" name="validLoginOpensHomePage" description="TC1.1 Valid credentials log the user in and open the home page" finished-at="2026-12-03T00:03:18 EET" duration-ms="2008" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginOpensHomePage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.LoginTests@1ddf84b8]" started-at="2026-12-03T00:03:18 EET" name="tearDown" finished-at="2026-12-03T00:03:18 EET" duration-ms="813" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.LoginTests@1ddf84b8]" started-at="2026-12-03T00:03:18 EET" name="setUp" finished-at="2026-12-03T00:03:21 EET" duration-ms="2605" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="wrongPasswordShowsError()[pri:2, instance:com.myvibe.tests.LoginTests@1ddf84b8]" started-at="2026-12-03T00:03:21 EET" name="wrongPasswordShowsError" description="TC1.2 Wrong password shows an error and keeps the user on the login page" finished-at="2026-12-03T00:03:22 EET" duration-ms="1440" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- wrongPasswordShowsError -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.LoginTests@1ddf84b8]" started-at="2026-12-03T00:03:22 EET" name="tearDown" finished-at="2026-12-03T00:03:23 EET" duration-ms="520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.LoginTests@1ddf84b8]" started-at="2026-12-03T00:03:23 EET" name="setUp" finished-at="2026-12-03T00:03:25 EET" duration-ms="2419" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="unknownEmailShowsError()[pri:3, instance:com.myvibe.tests.LoginTests@1ddf84b8]" started-at="2026-12-03T00:03:25 EET" name="unknownEmailShowsError" description="TC1.3 An email that is not registered is rejected" finished-at="2026-12-03T00:03:27 EET" duration-ms="2012" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- unknownEmailShowsError -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.LoginTests@1ddf84b8]" started-at="2026-12-03T00:03:27 EET" name="tearDown" finished-at="2026-12-03T00:03:28 EET" duration-ms="347" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.LoginTests@1ddf84b8]" started-at="2026-12-03T00:03:28 EET" name="setUp" finished-at="2026-12-03T00:03:30 EET" duration-ms="1897" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="emptyFieldsShowValidation()[pri:4, instance:com.myvibe.tests.LoginTests@1ddf84b8]" started-at="2026-12-03T00:03:30 EET" name="emptyFieldsShowValidation" description="TC1.4 Submitting empty fields shows a required-field message" finished-at="2026-12-03T00:03:31 EET" duration-ms="1765" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyFieldsShowValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.LoginTests@1ddf84b8]" started-at="2026-12-03T00:03:31 EET" name="tearDown" finished-at="2026-12-03T00:03:32 EET" duration-ms="424" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.LoginTests@1ddf84b8]" started-at="2026-12-03T00:03:32 EET" name="setUp" finished-at="2026-12-03T00:03:33 EET" duration-ms="1636" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="logoutEndsSession()[pri:5, instance:com.myvibe.tests.LoginTests@1ddf84b8]" started-at="2026-12-03T00:03:33 EET" name="logoutEndsSession" description="TC1.5 Logging out ends the session; protected pages redirect to login" finished-at="2026-12-03T00:03:36 EET" duration-ms="2673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutEndsSession -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.LoginTests@1ddf84b8]" started-at="2026-12-03T00:03:36 EET" name="tearDown" finished-at="2026-12-03T00:03:37 EET" duration-ms="424" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.myvibe.tests.LoginTests -->
+    </test> <!-- Scenario 1 - Login (valid and invalid) -->
+    <test started-at="2026-12-03T00:03:37 EET" name="Scenario 2 - Song search and filter" finished-at="2026-12-03T00:04:07 EET" duration-ms="30149">
+      <class name="com.myvibe.tests.SearchFilterTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:37 EET" name="setUp" finished-at="2026-12-03T00:03:39 EET" duration-ms="1919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openLibrary()[pri:0, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:39 EET" name="openLibrary" finished-at="2026-12-03T00:03:40 EET" duration-ms="1840" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLibrary -->
+        <test-method signature="searchByTitle()[pri:1, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:40 EET" name="searchByTitle" description="TC2.1 Searching by song title returns that song" finished-at="2026-12-03T00:03:41 EET" duration-ms="984" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchByTitle -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:41 EET" name="tearDown" finished-at="2026-12-03T00:03:42 EET" duration-ms="393" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:42 EET" name="setUp" finished-at="2026-12-03T00:03:44 EET" duration-ms="2020" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openLibrary()[pri:0, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:44 EET" name="openLibrary" finished-at="2026-12-03T00:03:46 EET" duration-ms="1928" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLibrary -->
+        <test-method signature="searchByArtist()[pri:2, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:46 EET" name="searchByArtist" description="TC2.2 Searching by artist returns only that artist&#039;s songs" finished-at="2026-12-03T00:03:47 EET" duration-ms="1086" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchByArtist -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:47 EET" name="tearDown" finished-at="2026-12-03T00:03:47 EET" duration-ms="546" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:47 EET" name="setUp" finished-at="2026-12-03T00:03:50 EET" duration-ms="2898" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openLibrary()[pri:0, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:50 EET" name="openLibrary" finished-at="2026-12-03T00:03:52 EET" duration-ms="1785" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLibrary -->
+        <test-method signature="searchWithNoResults()[pri:3, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:52 EET" name="searchWithNoResults" description="TC2.3 A search with no matches shows the empty state" finished-at="2026-12-03T00:03:53 EET" duration-ms="1100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchWithNoResults -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:53 EET" name="tearDown" finished-at="2026-12-03T00:03:54 EET" duration-ms="590" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:54 EET" name="setUp" finished-at="2026-12-03T00:03:56 EET" duration-ms="2596" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openLibrary()[pri:0, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:56 EET" name="openLibrary" finished-at="2026-12-03T00:03:58 EET" duration-ms="1834" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLibrary -->
+        <test-method signature="filterByGenre()[pri:4, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:58 EET" name="filterByGenre" description="TC2.4 Filtering by genre shows only songs of that genre" finished-at="2026-12-03T00:03:59 EET" duration-ms="808" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- filterByGenre -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:59 EET" name="tearDown" finished-at="2026-12-03T00:03:59 EET" duration-ms="487" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:03:59 EET" name="setUp" finished-at="2026-12-03T00:04:02 EET" duration-ms="2537" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="openLibrary()[pri:0, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:04:02 EET" name="openLibrary" finished-at="2026-12-03T00:04:04 EET" duration-ms="1885" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openLibrary -->
+        <test-method signature="searchFilterAndSortCombined()[pri:5, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:04:04 EET" name="searchFilterAndSortCombined" description="TC2.5 Search + genre filter combine, and sorting A–Z orders the results" finished-at="2026-12-03T00:04:06 EET" duration-ms="2154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchFilterAndSortCombined -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.SearchFilterTests@2d7275fc]" started-at="2026-12-03T00:04:06 EET" name="tearDown" finished-at="2026-12-03T00:04:07 EET" duration-ms="739" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.myvibe.tests.SearchFilterTests -->
+    </test> <!-- Scenario 2 - Song search and filter -->
+    <test started-at="2026-12-03T00:04:07 EET" name="Scenario 3 - Add to / remove from playlist (cart)" finished-at="2026-12-03T00:04:51 EET" duration-ms="44708">
+      <class name="com.myvibe.tests.PlaylistCartTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:07 EET" name="setUp" finished-at="2026-12-03T00:04:09 EET" duration-ms="2430" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="createEmptyPlaylist()[pri:0, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:09 EET" name="createEmptyPlaylist" finished-at="2026-12-03T00:04:14 EET" duration-ms="4702" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createEmptyPlaylist -->
+        <test-method signature="addOneSong()[pri:1, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:14 EET" name="addOneSong" description="TC3.1 Adding a song from the library puts it in the playlist" finished-at="2026-12-03T00:04:16 EET" duration-ms="1732" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addOneSong -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:16 EET" name="tearDown" finished-at="2026-12-03T00:04:16 EET" duration-ms="494" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:16 EET" name="setUp" finished-at="2026-12-03T00:04:18 EET" duration-ms="2235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="createEmptyPlaylist()[pri:0, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:18 EET" name="createEmptyPlaylist" finished-at="2026-12-03T00:04:22 EET" duration-ms="4002" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createEmptyPlaylist -->
+        <test-method signature="addSeveralSongs()[pri:2, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:22 EET" name="addSeveralSongs" description="TC3.2 Adding several songs updates the playlist count" finished-at="2026-12-03T00:04:24 EET" duration-ms="2094" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addSeveralSongs -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:24 EET" name="tearDown" finished-at="2026-12-03T00:04:25 EET" duration-ms="475" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:25 EET" name="setUp" finished-at="2026-12-03T00:04:27 EET" duration-ms="2064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="createEmptyPlaylist()[pri:0, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:27 EET" name="createEmptyPlaylist" finished-at="2026-12-03T00:04:31 EET" duration-ms="4127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createEmptyPlaylist -->
+        <test-method signature="duplicateIsNotAdded()[pri:3, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:31 EET" name="duplicateIsNotAdded" description="TC3.3 Adding the same song twice does not create a duplicate" finished-at="2026-12-03T00:04:32 EET" duration-ms="1275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- duplicateIsNotAdded -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:32 EET" name="tearDown" finished-at="2026-12-03T00:04:33 EET" duration-ms="496" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:33 EET" name="setUp" finished-at="2026-12-03T00:04:35 EET" duration-ms="2484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="createEmptyPlaylist()[pri:0, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:35 EET" name="createEmptyPlaylist" finished-at="2026-12-03T00:04:40 EET" duration-ms="4131" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createEmptyPlaylist -->
+        <test-method signature="removeOneSong()[pri:4, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:40 EET" name="removeOneSong" description="TC3.4 Removing a song takes it out and lowers the count" finished-at="2026-12-03T00:04:42 EET" duration-ms="2349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removeOneSong -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:42 EET" name="tearDown" finished-at="2026-12-03T00:04:42 EET" duration-ms="479" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:42 EET" name="setUp" finished-at="2026-12-03T00:04:45 EET" duration-ms="2266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="createEmptyPlaylist()[pri:0, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:45 EET" name="createEmptyPlaylist" finished-at="2026-12-03T00:04:49 EET" duration-ms="4045" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createEmptyPlaylist -->
+        <test-method signature="removeAllSongsShowsEmptyState()[pri:5, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:49 EET" name="removeAllSongsShowsEmptyState" description="TC3.5 Removing every song shows the empty playlist state" finished-at="2026-12-03T00:04:51 EET" duration-ms="2291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- removeAllSongsShowsEmptyState -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.PlaylistCartTests@5c33f1a9]" started-at="2026-12-03T00:04:51 EET" name="tearDown" finished-at="2026-12-03T00:04:51 EET" duration-ms="517" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.myvibe.tests.PlaylistCartTests -->
+    </test> <!-- Scenario 3 - Add to / remove from playlist (cart) -->
+    <test started-at="2026-12-03T00:04:51 EET" name="Scenario 4 - Create playlist flow (checkout)" finished-at="2026-12-03T00:05:28 EET" duration-ms="36334">
+      <class name="com.myvibe.tests.CheckoutFlowTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:04:51 EET" name="setUp" finished-at="2026-12-03T00:04:54 EET" duration-ms="2059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="startFlow()[pri:0, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:04:54 EET" name="startFlow" finished-at="2026-12-03T00:04:56 EET" duration-ms="2727" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startFlow -->
+        <test-method signature="nameIsRequired()[pri:1, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:04:56 EET" name="nameIsRequired" description="TC4.1 Continuing without a name shows a validation error" finished-at="2026-12-03T00:04:57 EET" duration-ms="978" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- nameIsRequired -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:04:57 EET" name="tearDown" finished-at="2026-12-03T00:04:58 EET" duration-ms="493" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:04:58 EET" name="setUp" finished-at="2026-12-03T00:05:00 EET" duration-ms="2544" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="startFlow()[pri:0, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:05:00 EET" name="startFlow" finished-at="2026-12-03T00:05:03 EET" duration-ms="2592" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startFlow -->
+        <test-method signature="reviewShowsEnteredDetails()[pri:2, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:05:03 EET" name="reviewShowsEnteredDetails" description="TC4.2 The review step shows exactly what was entered" finished-at="2026-12-03T00:05:04 EET" duration-ms="1433" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reviewShowsEnteredDetails -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:05:04 EET" name="tearDown" finished-at="2026-12-03T00:05:05 EET" duration-ms="444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:05:05 EET" name="setUp" finished-at="2026-12-03T00:05:07 EET" duration-ms="2048" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="startFlow()[pri:0, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:05:07 EET" name="startFlow" finished-at="2026-12-03T00:05:10 EET" duration-ms="3429" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startFlow -->
+        <test-method signature="editKeepsDraft()[pri:3, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:05:10 EET" name="editKeepsDraft" description="TC4.3 Going back to edit keeps the name and selected songs" finished-at="2026-12-03T00:05:12 EET" duration-ms="1853" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- editKeepsDraft -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:05:12 EET" name="tearDown" finished-at="2026-12-03T00:05:13 EET" duration-ms="543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:05:13 EET" name="setUp" finished-at="2026-12-03T00:05:15 EET" duration-ms="2195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="startFlow()[pri:0, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:05:15 EET" name="startFlow" finished-at="2026-12-03T00:05:18 EET" duration-ms="3034" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startFlow -->
+        <test-method signature="cancelSavesNothing()[pri:4, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:05:18 EET" name="cancelSavesNothing" description="TC4.4 Cancelling the flow saves nothing" finished-at="2026-12-03T00:05:20 EET" duration-ms="1888" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- cancelSavesNothing -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:05:20 EET" name="tearDown" finished-at="2026-12-03T00:05:20 EET" duration-ms="558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:05:20 EET" name="setUp" finished-at="2026-12-03T00:05:23 EET" duration-ms="2291" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="startFlow()[pri:0, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:05:23 EET" name="startFlow" finished-at="2026-12-03T00:05:26 EET" duration-ms="3023" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startFlow -->
+        <test-method signature="confirmSavesPlaylist()[pri:5, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:05:26 EET" name="confirmSavesPlaylist" description="TC4.5 Confirming the review saves the playlist and opens the confirmation" finished-at="2026-12-03T00:05:27 EET" duration-ms="1720" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- confirmSavesPlaylist -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.CheckoutFlowTests@4efbca5a]" started-at="2026-12-03T00:05:27 EET" name="tearDown" finished-at="2026-12-03T00:05:28 EET" duration-ms="467" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.myvibe.tests.CheckoutFlowTests -->
+    </test> <!-- Scenario 4 - Create playlist flow (checkout) -->
+    <test started-at="2026-12-03T00:05:28 EET" name="Scenario 5 - Confirmation and playback" finished-at="2026-12-03T00:06:07 EET" duration-ms="39190">
+      <class name="com.myvibe.tests.ConfirmationTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:28 EET" name="setUp" finished-at="2026-12-03T00:05:30 EET" duration-ms="2215" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="completeFlow()[pri:0, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:30 EET" name="completeFlow" finished-at="2026-12-03T00:05:35 EET" duration-ms="4734" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completeFlow -->
+        <test-method signature="showsNameAndCount()[pri:1, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:35 EET" name="showsNameAndCount" description="TC5.1 Confirmation shows the playlist name and the number of songs" finished-at="2026-12-03T00:05:35 EET" duration-ms="150" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- showsNameAndCount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:35 EET" name="tearDown" finished-at="2026-12-03T00:05:35 EET" duration-ms="498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:35 EET" name="setUp" finished-at="2026-12-03T00:05:38 EET" duration-ms="2255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="completeFlow()[pri:0, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:38 EET" name="completeFlow" finished-at="2026-12-03T00:05:42 EET" duration-ms="4247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completeFlow -->
+        <test-method signature="showsReferenceNumber()[pri:2, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:42 EET" name="showsReferenceNumber" description="TC5.2 Confirmation shows a reference number in the format PL-000000 that matches the id" finished-at="2026-12-03T00:05:42 EET" duration-ms="55" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- showsReferenceNumber -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:42 EET" name="tearDown" finished-at="2026-12-03T00:05:43 EET" duration-ms="573" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:43 EET" name="setUp" finished-at="2026-12-03T00:05:44 EET" duration-ms="1756" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="completeFlow()[pri:0, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:44 EET" name="completeFlow" finished-at="2026-12-03T00:05:49 EET" duration-ms="4285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completeFlow -->
+        <test-method signature="openPlaylistMatches()[pri:3, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:49 EET" name="openPlaylistMatches" description="TC5.3 &#039;Open playlist&#039; shows the saved playlist with the same songs" finished-at="2026-12-03T00:05:49 EET" duration-ms="337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openPlaylistMatches -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:49 EET" name="tearDown" finished-at="2026-12-03T00:05:49 EET" duration-ms="442" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:49 EET" name="setUp" finished-at="2026-12-03T00:05:52 EET" duration-ms="2247" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="completeFlow()[pri:0, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:52 EET" name="completeFlow" finished-at="2026-12-03T00:05:56 EET" duration-ms="4367" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completeFlow -->
+        <test-method signature="appearsInPlaylists()[pri:4, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:56 EET" name="appearsInPlaylists" description="TC5.4 The new playlist appears in the playlists list" finished-at="2026-12-03T00:05:57 EET" duration-ms="588" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- appearsInPlaylists -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:57 EET" name="tearDown" finished-at="2026-12-03T00:05:57 EET" duration-ms="578" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:57 EET" name="setUp" finished-at="2026-12-03T00:05:59 EET" duration-ms="2251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="completeFlow()[pri:0, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:05:59 EET" name="completeFlow" finished-at="2026-12-03T00:06:05 EET" duration-ms="5132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- completeFlow -->
+        <test-method signature="playNowStartsPlayback()[pri:5, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:06:05 EET" name="playNowStartsPlayback" description="TC5.5 &#039;Play now&#039; starts the first song in the player" finished-at="2026-12-03T00:06:05 EET" duration-ms="337" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- playNowStartsPlayback -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.myvibe.tests.ConfirmationTests@35e2d654]" started-at="2026-12-03T00:06:05 EET" name="tearDown" finished-at="2026-12-03T00:06:07 EET" duration-ms="2127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.myvibe.tests.ConfirmationTests -->
+    </test> <!-- Scenario 5 - Confirmation and playback -->
+  </suite> <!-- MyVibe Functional Suite -->
+</testng-results>

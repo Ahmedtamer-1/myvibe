@@ -1,0 +1,392 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="TestSuite" time="177.356" tests="25" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\Work\v&amp;v\project\MyVibe\selenium-tests\target\test-classes;D:\Work\v&amp;v\project\MyVibe\selenium-tests\target\classes;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-java\4.27.0\selenium-java-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-api\4.27.0\selenium-api-4.27.0.jar;C:\Users\asere\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.27.0\selenium-chrome-driver-4.27.0.jar;C:\Users\asere\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.27.0\selenium-chromium-driver-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-json\4.27.0\selenium-json-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.27.0\selenium-manager-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v129\4.27.0\selenium-devtools-v129-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v130\4.27.0\selenium-devtools-v130-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v131\4.27.0\selenium-devtools-v131-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.27.0\selenium-devtools-v85-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.27.0\selenium-edge-driver-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.27.0\selenium-firefox-driver-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-http\4.27.0\selenium-http-4.27.0.jar;C:\Users\asere\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.27.0\selenium-ie-driver-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.27.0\selenium-remote-driver-4.27.0.jar;C:\Users\asere\.m2\repository\com\google\guava\guava\33.3.1-jre\guava-33.3.1-jre.jar;C:\Users\asere\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\asere\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\asere\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\asere\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\asere\.m2\repository\com\google\errorprone\error_prone_annotations\2.28.0\error_prone_annotations-2.28.0.jar;C:\Users\asere\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\asere\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-api\1.44.1\opentelemetry-api-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-context\1.44.1\opentelemetry-context-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.44.1\opentelemetry-exporter-logging-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.44.1\opentelemetry-sdk-common-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.44.1\opentelemetry-sdk-extension-autoconfigure-spi-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.44.1\opentelemetry-sdk-extension-autoconfigure-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.44.1-alpha\opentelemetry-api-incubator-1.44.1-alpha.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.44.1\opentelemetry-sdk-trace-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.44.1\opentelemetry-sdk-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.44.1\opentelemetry-sdk-metrics-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.44.1\opentelemetry-sdk-logs-1.44.1.jar;C:\Users\asere\.m2\repository\net\bytebuddy\byte-buddy\1.15.10\byte-buddy-1.15.10.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-os\4.27.0\selenium-os-4.27.0.jar;C:\Users\asere\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.27.0\selenium-safari-driver-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-support\4.27.0\selenium-support-4.27.0.jar;C:\Users\asere\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\asere\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\asere\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\asere\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\asere\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar;"/>
+    <property name="java.vm.vendor" value="Microsoft"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://www.microsoft.com"/>
+    <property name="user.timezone" value="Africa/Cairo"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Microsoft\jdk-17.0.17.10-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\asere\AppData\Local\Temp\surefire7820489049153471371\surefirebooter-20261203000309701_3.jar C:\Users\asere\AppData\Local\Temp\surefire7820489049153471371 2026-12-03T00-03-09_398-jvmRun1 surefire-20261203000309701_1tmp surefire_0-20261203000309701_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\Work\v&amp;v\project\MyVibe\selenium-tests\target\test-classes;D:\Work\v&amp;v\project\MyVibe\selenium-tests\target\classes;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-java\4.27.0\selenium-java-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-api\4.27.0\selenium-api-4.27.0.jar;C:\Users\asere\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.27.0\selenium-chrome-driver-4.27.0.jar;C:\Users\asere\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.27.0\selenium-chromium-driver-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-json\4.27.0\selenium-json-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.27.0\selenium-manager-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v129\4.27.0\selenium-devtools-v129-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v130\4.27.0\selenium-devtools-v130-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v131\4.27.0\selenium-devtools-v131-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v85\4.27.0\selenium-devtools-v85-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.27.0\selenium-edge-driver-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.27.0\selenium-firefox-driver-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-http\4.27.0\selenium-http-4.27.0.jar;C:\Users\asere\.m2\repository\dev\failsafe\failsafe\3.3.2\failsafe-3.3.2.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.27.0\selenium-ie-driver-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.27.0\selenium-remote-driver-4.27.0.jar;C:\Users\asere\.m2\repository\com\google\guava\guava\33.3.1-jre\guava-33.3.1-jre.jar;C:\Users\asere\.m2\repository\com\google\guava\failureaccess\1.0.2\failureaccess-1.0.2.jar;C:\Users\asere\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\asere\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\asere\.m2\repository\org\checkerframework\checker-qual\3.43.0\checker-qual-3.43.0.jar;C:\Users\asere\.m2\repository\com\google\errorprone\error_prone_annotations\2.28.0\error_prone_annotations-2.28.0.jar;C:\Users\asere\.m2\repository\com\google\j2objc\j2objc-annotations\3.0.0\j2objc-annotations-3.0.0.jar;C:\Users\asere\.m2\repository\io\opentelemetry\semconv\opentelemetry-semconv\1.25.0-alpha\opentelemetry-semconv-1.25.0-alpha.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-api\1.44.1\opentelemetry-api-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-context\1.44.1\opentelemetry-context-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.44.1\opentelemetry-exporter-logging-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.44.1\opentelemetry-sdk-common-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.44.1\opentelemetry-sdk-extension-autoconfigure-spi-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.44.1\opentelemetry-sdk-extension-autoconfigure-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-api-incubator\1.44.1-alpha\opentelemetry-api-incubator-1.44.1-alpha.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.44.1\opentelemetry-sdk-trace-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.44.1\opentelemetry-sdk-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.44.1\opentelemetry-sdk-metrics-1.44.1.jar;C:\Users\asere\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.44.1\opentelemetry-sdk-logs-1.44.1.jar;C:\Users\asere\.m2\repository\net\bytebuddy\byte-buddy\1.15.10\byte-buddy-1.15.10.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-os\4.27.0\selenium-os-4.27.0.jar;C:\Users\asere\.m2\repository\org\apache\commons\commons-exec\1.4.0\commons-exec-1.4.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.27.0\selenium-safari-driver-4.27.0.jar;C:\Users\asere\.m2\repository\org\seleniumhq\selenium\selenium-support\4.27.0\selenium-support-4.27.0.jar;C:\Users\asere\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\asere\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\asere\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\asere\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\asere\.m2\repository\org\slf4j\slf4j-simple\2.0.13\slf4j-simple-2.0.13.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\asere"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-10-21"/>
+    <property name="java.home" value="C:\Program Files\Microsoft\jdk-17.0.17.10-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\Work\v&amp;v\project\MyVibe\selenium-tests"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\asere\AppData\Local\Temp\surefire7820489049153471371\surefirebooter-20261203000309701_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="17.0.17+10-LTS"/>
+    <property name="user.name" value="asere"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="browser" value="chrome"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Microsoft-12574423"/>
+    <property name="localRepository" value="C:\Users\asere\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/microsoft/openjdk/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\asere\AppData\Local\Temp\"/>
+    <property name="java.version" value="17.0.17"/>
+    <property name="user.dir" value="D:\Work\v&amp;v\project\MyVibe\selenium-tests"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="headless" value="true"/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="baseUrl" value="http://localhost:8080"/>
+    <property name="java.library.path" value="C:\Program Files\Microsoft\jdk-17.0.17.10-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\asere\bin;D:\Programs\Git\mingw64\bin;D:\Programs\Git\usr\local\bin;D:\Programs\Git\usr\bin;D:\Programs\Git\usr\bin;D:\Programs\Git\mingw64\bin;D:\Programs\Git\usr\bin;C:\Users\asere\bin;C:\Program Files\ImageMagick-7.1.2-Q16-HDRI;C:\Program Files\Common Files\Oracle\Java\javapath;D:\Meta Horizon\Support\oculus-runtime;C:\Program Files\Microsoft\jdk-17.0.17.10-hotspot\bin;C:\Program Files (x86)\Common Files\Intel\Shared Libraries\redist\intel64\compiler;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;D:\Programs\Git\cmd;C:\Program Files\dotnet;C:\Program Files\nodejs;C:\Program Files\Docker\Docker\resources\bin;C:\Program Files\Cloudflare\Cloudflare WARP;C:\Users\asere\.cargo\bin;C:\Users\asere\AppData\Local\hermes\node;C:\Users\asere\AppData\Local\hermes\bin;C:\Users\asere\.local\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin;C:\Users\asere\AppData\Local\Microsoft\WindowsApps;D:\Programs\Microsoft VS Code\bin;C:\Users\asere\AppData\Roaming\npm;C:\Users\asere\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\asere\AppData\Local\Programs\Ollama;C:\Users\asere\AppData\Local\Microsoft\WinGet\Links;C:\Users\asere\AppData\Local\Microsoft\WinGet\Packages\yt-dlp.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-N-122319-gf6a95c7eb7-win64-gpl\bin;C:\Users\asere\.dotnet\tools;C:\Users\asere\AppData\Local\spicetify;C:\Users\asere\.lmstudio\bin;C:\Users\asere\AppData\Local\Programs\Cua\cua-driver\bin;C:\Users\asere\AppData\Local\Unity\bin;C:\ProgramData\asere\GitHubDesktop\bin;C:\Program Files\nodejs;D:\Programs\Git\usr\bin\vendor_perl;D:\Programs\Git\usr\bin\core_perl;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Microsoft"/>
+    <property name="java.vm.version" value="17.0.17+10-LTS"/>
+    <property name="java.specification.maintenance.version" value="1"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="61.0"/>
+  </properties>
+  <testcase name="validLoginOpensHomePage" classname="com.myvibe.tests.LoginTests" time="2.031">
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Dec 03, 2026 12:03:15 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:15 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:16 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:16 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  LoginTests.validLoginOpensHomePage
+Dec 03, 2026 12:03:18 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   LoginTests.validLoginOpensHomePage
+]]></system-err>
+  </testcase>
+  <testcase name="wrongPasswordShowsError" classname="com.myvibe.tests.LoginTests" time="1.438">
+    <system-err><![CDATA[Dec 03, 2026 12:03:21 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:21 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:21 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:21 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  LoginTests.wrongPasswordShowsError
+Dec 03, 2026 12:03:22 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   LoginTests.wrongPasswordShowsError
+]]></system-err>
+  </testcase>
+  <testcase name="unknownEmailShowsError" classname="com.myvibe.tests.LoginTests" time="2.011">
+    <system-err><![CDATA[Dec 03, 2026 12:03:25 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:25 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:25 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:25 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  LoginTests.unknownEmailShowsError
+Dec 03, 2026 12:03:27 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   LoginTests.unknownEmailShowsError
+]]></system-err>
+  </testcase>
+  <testcase name="emptyFieldsShowValidation" classname="com.myvibe.tests.LoginTests" time="1.764">
+    <system-err><![CDATA[Dec 03, 2026 12:03:30 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:30 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:30 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:30 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  LoginTests.emptyFieldsShowValidation
+Dec 03, 2026 12:03:31 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   LoginTests.emptyFieldsShowValidation
+]]></system-err>
+  </testcase>
+  <testcase name="logoutEndsSession" classname="com.myvibe.tests.LoginTests" time="2.674">
+    <system-err><![CDATA[Dec 03, 2026 12:03:33 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:33 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:33 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:33 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  LoginTests.logoutEndsSession
+Dec 03, 2026 12:03:36 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   LoginTests.logoutEndsSession
+]]></system-err>
+  </testcase>
+  <testcase name="searchByTitle" classname="com.myvibe.tests.SearchFilterTests" time="0.986">
+    <system-err><![CDATA[Dec 03, 2026 12:03:38 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:38 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:39 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:40 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  SearchFilterTests.searchByTitle
+Dec 03, 2026 12:03:41 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   SearchFilterTests.searchByTitle
+]]></system-err>
+  </testcase>
+  <testcase name="searchByArtist" classname="com.myvibe.tests.SearchFilterTests" time="1.087">
+    <system-err><![CDATA[Dec 03, 2026 12:03:44 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:44 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:44 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:46 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  SearchFilterTests.searchByArtist
+Dec 03, 2026 12:03:47 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   SearchFilterTests.searchByArtist
+]]></system-err>
+  </testcase>
+  <testcase name="searchWithNoResults" classname="com.myvibe.tests.SearchFilterTests" time="1.102">
+    <system-err><![CDATA[Dec 03, 2026 12:03:50 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:50 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:50 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:52 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  SearchFilterTests.searchWithNoResults
+Dec 03, 2026 12:03:53 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   SearchFilterTests.searchWithNoResults
+]]></system-err>
+  </testcase>
+  <testcase name="filterByGenre" classname="com.myvibe.tests.SearchFilterTests" time="0.808">
+    <system-err><![CDATA[Dec 03, 2026 12:03:56 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:56 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:56 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:58 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  SearchFilterTests.filterByGenre
+Dec 03, 2026 12:03:59 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   SearchFilterTests.filterByGenre
+]]></system-err>
+  </testcase>
+  <testcase name="searchFilterAndSortCombined" classname="com.myvibe.tests.SearchFilterTests" time="2.155">
+    <system-err><![CDATA[Dec 03, 2026 12:04:02 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:04:02 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:04:02 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:04:04 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  SearchFilterTests.searchFilterAndSortCombined
+Dec 03, 2026 12:04:06 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   SearchFilterTests.searchFilterAndSortCombined
+]]></system-err>
+  </testcase>
+  <testcase name="addOneSong" classname="com.myvibe.tests.PlaylistCartTests" time="1.733">
+    <system-err><![CDATA[Dec 03, 2026 12:04:09 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:04:09 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:04:09 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:04:14 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  PlaylistCartTests.addOneSong
+Dec 03, 2026 12:04:16 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   PlaylistCartTests.addOneSong
+]]></system-err>
+  </testcase>
+  <testcase name="addSeveralSongs" classname="com.myvibe.tests.PlaylistCartTests" time="2.095">
+    <system-err><![CDATA[Dec 03, 2026 12:04:18 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:04:18 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:04:18 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:04:22 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  PlaylistCartTests.addSeveralSongs
+Dec 03, 2026 12:04:24 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   PlaylistCartTests.addSeveralSongs
+]]></system-err>
+  </testcase>
+  <testcase name="duplicateIsNotAdded" classname="com.myvibe.tests.PlaylistCartTests" time="1.277">
+    <system-err><![CDATA[Dec 03, 2026 12:04:27 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:04:27 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:04:27 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:04:31 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  PlaylistCartTests.duplicateIsNotAdded
+Dec 03, 2026 12:04:32 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   PlaylistCartTests.duplicateIsNotAdded
+]]></system-err>
+  </testcase>
+  <testcase name="removeOneSong" classname="com.myvibe.tests.PlaylistCartTests" time="2.352">
+    <system-err><![CDATA[Dec 03, 2026 12:04:35 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:04:35 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:04:35 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:04:40 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  PlaylistCartTests.removeOneSong
+Dec 03, 2026 12:04:42 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   PlaylistCartTests.removeOneSong
+]]></system-err>
+  </testcase>
+  <testcase name="removeAllSongsShowsEmptyState" classname="com.myvibe.tests.PlaylistCartTests" time="2.292">
+    <system-err><![CDATA[Dec 03, 2026 12:04:45 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:04:45 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:04:45 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:04:49 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  PlaylistCartTests.removeAllSongsShowsEmptyState
+Dec 03, 2026 12:04:51 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   PlaylistCartTests.removeAllSongsShowsEmptyState
+]]></system-err>
+  </testcase>
+  <testcase name="nameIsRequired" classname="com.myvibe.tests.CheckoutFlowTests" time="0.98">
+    <system-err><![CDATA[Dec 03, 2026 12:04:54 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:04:54 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:04:54 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:04:56 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  CheckoutFlowTests.nameIsRequired
+Dec 03, 2026 12:04:57 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   CheckoutFlowTests.nameIsRequired
+]]></system-err>
+  </testcase>
+  <testcase name="reviewShowsEnteredDetails" classname="com.myvibe.tests.CheckoutFlowTests" time="1.434">
+    <system-err><![CDATA[Dec 03, 2026 12:05:00 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:00 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:00 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:03 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  CheckoutFlowTests.reviewShowsEnteredDetails
+Dec 03, 2026 12:05:04 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   CheckoutFlowTests.reviewShowsEnteredDetails
+]]></system-err>
+  </testcase>
+  <testcase name="editKeepsDraft" classname="com.myvibe.tests.CheckoutFlowTests" time="1.854">
+    <system-err><![CDATA[Dec 03, 2026 12:05:07 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:07 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:07 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:10 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  CheckoutFlowTests.editKeepsDraft
+Dec 03, 2026 12:05:12 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   CheckoutFlowTests.editKeepsDraft
+]]></system-err>
+  </testcase>
+  <testcase name="cancelSavesNothing" classname="com.myvibe.tests.CheckoutFlowTests" time="1.89">
+    <system-err><![CDATA[Dec 03, 2026 12:05:15 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:15 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:15 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:18 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  CheckoutFlowTests.cancelSavesNothing
+Dec 03, 2026 12:05:20 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   CheckoutFlowTests.cancelSavesNothing
+]]></system-err>
+  </testcase>
+  <testcase name="confirmSavesPlaylist" classname="com.myvibe.tests.CheckoutFlowTests" time="1.719">
+    <system-err><![CDATA[Dec 03, 2026 12:05:23 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:23 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:23 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:26 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  CheckoutFlowTests.confirmSavesPlaylist
+Dec 03, 2026 12:05:27 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   CheckoutFlowTests.confirmSavesPlaylist
+]]></system-err>
+  </testcase>
+  <testcase name="showsNameAndCount" classname="com.myvibe.tests.ConfirmationTests" time="0.15">
+    <system-err><![CDATA[Dec 03, 2026 12:05:30 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:30 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:30 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:35 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  ConfirmationTests.showsNameAndCount
+Dec 03, 2026 12:05:35 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   ConfirmationTests.showsNameAndCount
+]]></system-err>
+  </testcase>
+  <testcase name="showsReferenceNumber" classname="com.myvibe.tests.ConfirmationTests" time="0.056">
+    <system-err><![CDATA[Dec 03, 2026 12:05:38 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:38 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:38 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:42 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  ConfirmationTests.showsReferenceNumber
+Dec 03, 2026 12:05:42 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   ConfirmationTests.showsReferenceNumber
+]]></system-err>
+  </testcase>
+  <testcase name="openPlaylistMatches" classname="com.myvibe.tests.ConfirmationTests" time="0.338">
+    <system-err><![CDATA[Dec 03, 2026 12:05:44 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:44 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:44 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:49 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  ConfirmationTests.openPlaylistMatches
+Dec 03, 2026 12:05:49 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   ConfirmationTests.openPlaylistMatches
+]]></system-err>
+  </testcase>
+  <testcase name="appearsInPlaylists" classname="com.myvibe.tests.ConfirmationTests" time="0.587">
+    <system-err><![CDATA[Dec 03, 2026 12:05:52 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:52 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:52 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:56 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  ConfirmationTests.appearsInPlaylists
+Dec 03, 2026 12:05:57 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   ConfirmationTests.appearsInPlaylists
+]]></system-err>
+  </testcase>
+  <testcase name="playNowStartsPlayback" classname="com.myvibe.tests.ConfirmationTests" time="0.337">
+    <system-err><![CDATA[Dec 03, 2026 12:05:59 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:59 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:59 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:06:05 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  ConfirmationTests.playNowStartsPlayback
+Dec 03, 2026 12:06:05 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   ConfirmationTests.playNowStartsPlayback
+]]></system-err>
+  </testcase>
+</testsuite>

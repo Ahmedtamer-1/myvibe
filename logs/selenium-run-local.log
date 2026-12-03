@@ -1,0 +1,293 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< com.myvibe:myvibe-selenium-tests >------------------
+[INFO] Building MyVibe – Selenium WebDriver test suite 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ myvibe-selenium-tests ---
+[INFO] skip non existing resourceDirectory D:\Work\v&v\project\MyVibe\selenium-tests\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ myvibe-selenium-tests ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ myvibe-selenium-tests ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ myvibe-selenium-tests ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ myvibe-selenium-tests ---
+[INFO] Using auto detected provider org.apache.maven.surefire.testng.TestNGProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running TestSuite
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Dec 03, 2026 12:03:15 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:15 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:16 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:16 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  LoginTests.validLoginOpensHomePage
+Dec 03, 2026 12:03:18 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   LoginTests.validLoginOpensHomePage
+Dec 03, 2026 12:03:21 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:21 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:21 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:21 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  LoginTests.wrongPasswordShowsError
+Dec 03, 2026 12:03:22 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   LoginTests.wrongPasswordShowsError
+Dec 03, 2026 12:03:25 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:25 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:25 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:25 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  LoginTests.unknownEmailShowsError
+Dec 03, 2026 12:03:27 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   LoginTests.unknownEmailShowsError
+Dec 03, 2026 12:03:30 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:30 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:30 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:30 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  LoginTests.emptyFieldsShowValidation
+Dec 03, 2026 12:03:31 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   LoginTests.emptyFieldsShowValidation
+Dec 03, 2026 12:03:33 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:33 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:33 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:33 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  LoginTests.logoutEndsSession
+Dec 03, 2026 12:03:36 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   LoginTests.logoutEndsSession
+Dec 03, 2026 12:03:38 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:38 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:39 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:40 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  SearchFilterTests.searchByTitle
+Dec 03, 2026 12:03:41 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   SearchFilterTests.searchByTitle
+Dec 03, 2026 12:03:44 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:44 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:44 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:46 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  SearchFilterTests.searchByArtist
+Dec 03, 2026 12:03:47 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   SearchFilterTests.searchByArtist
+Dec 03, 2026 12:03:50 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:50 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:50 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:52 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  SearchFilterTests.searchWithNoResults
+Dec 03, 2026 12:03:53 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   SearchFilterTests.searchWithNoResults
+Dec 03, 2026 12:03:56 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:03:56 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:03:56 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:03:58 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  SearchFilterTests.filterByGenre
+Dec 03, 2026 12:03:59 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   SearchFilterTests.filterByGenre
+Dec 03, 2026 12:04:02 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:04:02 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:04:02 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:04:04 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  SearchFilterTests.searchFilterAndSortCombined
+Dec 03, 2026 12:04:06 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   SearchFilterTests.searchFilterAndSortCombined
+Dec 03, 2026 12:04:09 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:04:09 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:04:09 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:04:14 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  PlaylistCartTests.addOneSong
+Dec 03, 2026 12:04:16 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   PlaylistCartTests.addOneSong
+Dec 03, 2026 12:04:18 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:04:18 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:04:18 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:04:22 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  PlaylistCartTests.addSeveralSongs
+Dec 03, 2026 12:04:24 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   PlaylistCartTests.addSeveralSongs
+Dec 03, 2026 12:04:27 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:04:27 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:04:27 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:04:31 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  PlaylistCartTests.duplicateIsNotAdded
+Dec 03, 2026 12:04:32 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   PlaylistCartTests.duplicateIsNotAdded
+Dec 03, 2026 12:04:35 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:04:35 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:04:35 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:04:40 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  PlaylistCartTests.removeOneSong
+Dec 03, 2026 12:04:42 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   PlaylistCartTests.removeOneSong
+Dec 03, 2026 12:04:45 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:04:45 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:04:45 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:04:49 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  PlaylistCartTests.removeAllSongsShowsEmptyState
+Dec 03, 2026 12:04:51 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   PlaylistCartTests.removeAllSongsShowsEmptyState
+Dec 03, 2026 12:04:54 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:04:54 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:04:54 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:04:56 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  CheckoutFlowTests.nameIsRequired
+Dec 03, 2026 12:04:57 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   CheckoutFlowTests.nameIsRequired
+Dec 03, 2026 12:05:00 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:00 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:00 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:03 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  CheckoutFlowTests.reviewShowsEnteredDetails
+Dec 03, 2026 12:05:04 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   CheckoutFlowTests.reviewShowsEnteredDetails
+Dec 03, 2026 12:05:07 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:07 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:07 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:10 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  CheckoutFlowTests.editKeepsDraft
+Dec 03, 2026 12:05:12 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   CheckoutFlowTests.editKeepsDraft
+Dec 03, 2026 12:05:15 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:15 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:15 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:18 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  CheckoutFlowTests.cancelSavesNothing
+Dec 03, 2026 12:05:20 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   CheckoutFlowTests.cancelSavesNothing
+Dec 03, 2026 12:05:23 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:23 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:23 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:26 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  CheckoutFlowTests.confirmSavesPlaylist
+Dec 03, 2026 12:05:27 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   CheckoutFlowTests.confirmSavesPlaylist
+Dec 03, 2026 12:05:30 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:30 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:30 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:35 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  ConfirmationTests.showsNameAndCount
+Dec 03, 2026 12:05:35 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   ConfirmationTests.showsNameAndCount
+Dec 03, 2026 12:05:38 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:38 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:38 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:42 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  ConfirmationTests.showsReferenceNumber
+Dec 03, 2026 12:05:42 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   ConfirmationTests.showsReferenceNumber
+Dec 03, 2026 12:05:44 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:44 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:44 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:49 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  ConfirmationTests.openPlaylistMatches
+Dec 03, 2026 12:05:49 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   ConfirmationTests.openPlaylistMatches
+Dec 03, 2026 12:05:52 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:52 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:52 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:05:56 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  ConfirmationTests.appearsInPlaylists
+Dec 03, 2026 12:05:57 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   ConfirmationTests.appearsInPlaylists
+Dec 03, 2026 12:05:59 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find CDP implementation matching 158
+Dec 03, 2026 12:05:59 AM org.openqa.selenium.chromium.ChromiumDriver lambda$new$5
+WARNING: Unable to find version of CDP to use for 158.0.8127.91. You may need to include a dependency on a specific version of the CDP using something similar to `org.seleniumhq.selenium:selenium-devtools-v86:4.27.0` where the version ("v86") matches the version of the chromium-based browser you're using and the version number of the artifact is the same as Selenium's.
+Dec 03, 2026 12:05:59 AM com.myvibe.utils.DriverManager initDriver
+INFO: Started chrome (headless)
+Dec 03, 2026 12:06:05 AM com.myvibe.utils.TestListener onTestStart
+INFO: ? START  ConfirmationTests.playNowStartsPlayback
+Dec 03, 2026 12:06:05 AM com.myvibe.utils.TestListener onTestSuccess
+INFO: ? PASS   ConfirmationTests.playNowStartsPlayback
+Dec 03, 2026 12:06:07 AM com.myvibe.utils.TestListener onFinish
+INFO: HTML report written to D:\Work\v&v\project\MyVibe\selenium-tests\target\test-report\MyVibe-Test-Report.html
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 177.4 s -- in TestSuite
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 25, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  03:02 min
+[INFO] Finished at: 2026-12-03T00:06:08+02:00
+[INFO] ------------------------------------------------------------------------

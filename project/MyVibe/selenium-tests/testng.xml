@@ -1,0 +1,22 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MyVibe Functional Suite" verbose="1">
+  <listeners>
+    <listener class-name="com.myvibe.utils.TestListener"/>
+  </listeners>
+
+  <test name="Scenario 1 - Login (valid and invalid)">
+    <classes><class name="com.myvibe.tests.LoginTests"/></classes>
+  </test>
+  <test name="Scenario 2 - Song search and filter">
+    <classes><class name="com.myvibe.tests.SearchFilterTests"/></classes>
+  </test>
+  <test name="Scenario 3 - Add to / remove from playlist (cart)">
+    <classes><class name="com.myvibe.tests.PlaylistCartTests"/></classes>
+  </test>
+  <test name="Scenario 4 - Create playlist flow (checkout)">
+    <classes><class name="com.myvibe.tests.CheckoutFlowTests"/></classes>
+  </test>
+  <test name="Scenario 5 - Confirmation and playback">
+    <classes><class name="com.myvibe.tests.ConfirmationTests"/></classes>
+  </test>
+</suite>

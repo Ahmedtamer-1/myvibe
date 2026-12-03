@@ -1,0 +1,20 @@
+# Downloaded tools (JMeter, Maven) - see README for versions
+tools/
+
+# Raw JMeter output (multi-GB .jtl / errors.xml). The HTML dashboards are in 3-6.
+project/MyVibe/jmeter/results/
+project/DemoWebShop-jmeter/results/
+*.jtl
+jmeter.log
+
+# Build output
+target/
+__pycache__/
+
+# Bundles (rebuild with Compress-Archive, see README)
+*.zip
+
+# Office lock files / OS junk
+~$*
+Thumbs.db
+desktop.ini
