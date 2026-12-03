@@ -1,0 +1,33 @@
+# Local copy of MyVibe for the Selenium and JMeter tests: http://localhost:8080
+#   docker compose up -d --build      start (database is seeded from website/database.sql)
+#   docker compose down -v            stop and wipe the database
+services:
+  db:
+    image: mariadb:10.11
+    environment:
+      MARIADB_DATABASE: myvibe
+      MARIADB_USER: myvibe
+      MARIADB_PASSWORD: myvibe_pass          # local test database only
+      MARIADB_ROOT_PASSWORD: myvibe_root
+    command: --max-connections=500
+    volumes:
+      - ./website/database.sql:/docker-entrypoint-initdb.d/01-myvibe.sql:ro
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+  web:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    environment:
+      DB_HOST: db
+      DB_NAME: myvibe
+      DB_USER: myvibe
+      DB_PASS: myvibe_pass
+    ports:
+      - "8080:80"
+    depends_on:
+      db:
+        condition: service_healthy

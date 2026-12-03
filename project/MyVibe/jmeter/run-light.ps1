@@ -1,6 +1,6 @@
 # Light load test: 25 users for 3 minutes, failed responses saved with their body to errors.xml.
 # Works from paths that contain "&" (calls JMeter's jar directly instead of jmeter.bat).
-param([string]$JMeterHome = "D:\Work\v&v\tools\apache-jmeter-5.6.3")
+param([string]$JMeterHome = "$PSScriptRoot\..\..\..\tools\apache-jmeter-5.6.3")
 Set-Location $PSScriptRoot
 $out = "results\light-" + (Get-Date -Format yyyyMMdd-HHmmss)
 New-Item -ItemType Directory -Force $out | Out-Null
